@@ -1,8 +1,8 @@
-# HEllo, I'm Maryam EL-ALAMI 👋
+# Hello, I'm Maryam EL-ALAMI 👋
 
-**AI & Data Science | Machine Learning | Big Data Engineering**
+**AI & Data Science Engineer | Machine Learning | Big Data Engineering**
 
-I am an engineering student at the École Nationale de l'Intelligence Artificielle et du Digital (ENIAD), Morocco, with an interest in building practical AI and data-driven applications. My work spans machine learning, natural language processing, recommendation systems, distributed data pipelines and full-stack development.
+I am an engineer and graduate of the École Nationale de l'Intelligence Artificielle et du Digital (ENIAD), Morocco, focused on building practical AI and data-driven applications. My work spans machine learning, natural language processing, recommendation systems, distributed data pipelines and full-stack development.
 
 ## Featured projects
 
