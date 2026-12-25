@@ -1,4 +1,4 @@
-# Hi, I'm Maryam EL-ALAMI 👋
+# HEllo, I'm Maryam EL-ALAMI 👋
 
 **AI & Data Science | Machine Learning | Big Data Engineering**
 
